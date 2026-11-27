@@ -23,3 +23,6 @@
 12. konsumsi jangan dipisah antara juri dan tamu undangan, dan gak boleh KURANG ATAU LEBIH
 13. Nota harus mencantumkan tanggal juga
 14. di bukti tf gak boleh ada biaya adminnya 
+15. Untuk surat undangan dosen printkan yang asli (bukan ss/scan)
+16. sertakan juga NOTA yang asli (ditempel di kertas hasil ss/scan ataupun bisa dilem pada kertas kosong saja (tanpa kop))
+17. sertakan ttd penerima konsumsi yang asli

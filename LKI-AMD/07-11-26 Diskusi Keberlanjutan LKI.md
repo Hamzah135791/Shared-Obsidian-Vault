@@ -49,7 +49,7 @@ Keputrian
 - muslimah boothcamp akhinrya bisa berjalan lagi setelah sekian lama hiatus (lagi banyak yang enggak di malang), staff muda ikut juga 
 - 27 november muslimah sharing session terakhir, nanti akan diubah konsepnya (kayak bikin paper mtq)
 - yang dibatalin muslimah berbagi movement
-- muslimah berbagi movement akan sebar surat ke lembaga dakwah fakultas lain (via group keputrian skala fakultas), untuk suratnya minta ke sekretaris
+- akan sebar surat ke lembaga dakwah fakultas lain (via group keputrian skala fakultas), untuk suratnya minta ke sekretaris
 
 
 # 3. Membicarakan tentang tanggal 28 November dan rencana penyampaian hasil proker selama ini.
