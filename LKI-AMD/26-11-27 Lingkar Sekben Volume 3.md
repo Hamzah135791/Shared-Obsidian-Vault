@@ -8,6 +8,7 @@
 
  - Deadline pengumpulan year book **11 Desember**
  - Deadline pengisian NIK  **5 Desember**
+ - yearbook program kerja yang dicantumkan adalah yang diajukan ke BEM dan KMA 
  - Alasan year book pembuatan adalah karena diminta oleh Kemahasiswaan 
  - bagian luaran pada year book berisi  buat capaian/kendala/capaian/dsb
  - form pengisian nik diisi oleh ketua pelaksana tiap acara karena diminta oleh keuangan dalam urusan pencairan
